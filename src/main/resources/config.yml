@@ -1,0 +1,15 @@
+verzauberungen:
+  sharpness: 12
+  smite: 12
+  bane_of_arthropods: 12
+  knockback: 12
+  looting: 12
+  unbreaking: 12
+  mending: 12
+  breach: 12
+  wind_burst: 70
+  lunge: 10
+extra-reichweite: 2.0
+blitz-schaden: 8.0
+feuer-dauer-sekunden: 5
+schockwelle-radius: 5.0
